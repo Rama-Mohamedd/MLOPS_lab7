@@ -28,7 +28,6 @@ Both embedding models were tested using the same dataset, question, and generati
 
 ![Two Embedding Methods](https://github.com/user-attachments/assets/9a10b713-77b3-464c-8f3d-84eaf2de490e)
 
-### Conclusion
 
 ### Conclusion
 
